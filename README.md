@@ -6,6 +6,7 @@ A responsive, static personal portfolio designed for GitHub Pages.
 - `index.html` — page structure
 - `styles.css` — visual design and responsive layout
 - `script.js` — all editable portfolio content and navigation tabs
+- `profile.jpg` — optional profile photo stored in the repository root
 
 ## Edit your tabs and content
 Open `script.js`. At the top, find the `portfolio` object.
@@ -24,22 +25,22 @@ In `script.js`, update:
 - `projects` — add project descriptions and links to samples
 - `contact` — add your real email address and LinkedIn URL
 
-The website has been populated using your uploaded Executive Assistant CV. Your professional photo is included at `assets/profile.jpg`. You can still add your high school graduation year if desired, and add links or screenshots for your project samples. Your university, high school, and LinkedIn details have been added.
+The website has been populated using your uploaded Executive Assistant CV. Your professional photo file is `profile.jpg` in the repository root. You can still add your high school graduation year if desired, and add links or screenshots for your project samples. Your university, high school, and LinkedIn details have been added.
 
 ## Publish free with GitHub Pages
 1. Sign in at https://github.com/ or create a free account.
 2. Create a new repository named `yourusername.github.io` (replace `yourusername` with your GitHub username).
-3. Upload `index.html`, `styles.css`, `script.js`, and this README to the repository's root.
+3. Upload `index.html`, `styles.css`, `script.js`, `README.md`, and `profile.jpg` to the repository's root.
 4. Open the repository's **Settings → Pages**.
 5. Under **Build and deployment**, choose **Deploy from a branch**.
 6. Select branch **main** and folder **/(root)**, then save.
 7. Wait a few minutes. Your site will be available at `https://yourusername.github.io/`.
 
 ## Add a profile photo
-Create an `assets` folder and upload a photo named `profile.jpg`. The current hero uses a styled placeholder. To show your photo, replace the `.portrait-placeholder` block in `index.html` with:
+Upload `profile.jpg` directly to the repository root (the same folder as `index.html`); you do not need to create an `assets` folder. The current hero uses a styled placeholder. To show your photo, replace the `.portrait-placeholder` block in `index.html` with:
 
 ```html
-<img class="profile-photo" src="assets/profile.jpg" alt="Jechelle Kate Torres">
+<img class="profile-photo" src="profile.jpg" alt="Jechelle Kate Torres">
 ```
 
 Then add this to `styles.css`:
