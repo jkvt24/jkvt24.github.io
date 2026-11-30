@@ -20,14 +20,14 @@ const portfolio = {
       qualification: "Bachelor of Secondary Education, Major in English",
       institution: "University of Southeastern Philippines — Davao City",
       details: "Cum Laude · Dean’s Lister for four years",
-      note: "Bachelor of Secondary Education, Major in English · Batch 2019"
+      note: "International Internship - Vietnam"
     },
     {
-      period: "HIGH SCHOOL",
+      period: "BATCH 2015",
       qualification: "High School Diploma",
       institution: "Rizal Memorial Institute of Dapitan City Inc.",
-      details: "Add your school name, graduation year, and any honors or achievements.",
-      note: "Add your graduation year and any honors or achievements if you would like them displayed."
+      details: "With Honors",
+      note: "SSG Officer, Campus Ministry Volunteer"
     }
   ],
   experience: [
