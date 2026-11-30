@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Professional portfolio of Jechelle Kate Torres — educator, tutor, and administrative support professional." />
+  <title>Jechelle Kate Torres | Professional Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Go to home"><span class="brand-mark">J</span><span data-brand>Jechelle Kate Torres</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav" aria-label="Main navigation"></nav>
+  </header>
+
+  <main>
+    <section class="hero page-section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">EDUCATION · ADMINISTRATIVE SUPPORT · CREATIVE PROJECTS</p>
+        <h1>Hello, I'm <span class="accent">Jechelle Kate.</span></h1>
+        <p class="hero-lead">Executive Assistant | Administrative Operations | Executive Support</p>
+        <p class="body-copy">I’m an organized, resourceful administrative professional with experience supporting executive and business operations, coordinating schedules and communications, preparing documents, conducting research, and managing follow-through across competing priorities. I also bring a strong foundation in education and online tutoring, with a Bachelor of Secondary Education major in English, Cum Laude.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button secondary" href="#contact">Get in touch</a>
+        </div>
+        <div class="hero-note"><span class="dot"></span> Open to meaningful remote opportunities</div>
+      </div>
+      <div class="hero-visual">
+        <img class="profile-photo" src="assets/profile.jpg" alt="Professional portrait of Jechelle Kate Torres">
+        <div class="floating-card"><span class="mini-icon">✦</span><div><strong>Curious by nature</strong><small>Always learning and improving</small></div></div>
+      </div>
+    </section>
+
+    <section class="intro-strip">
+      <div><strong>Education</strong><span>Teaching & tutoring</span></div>
+      <div><strong>Organization</strong><span>Executive & admin support</span></div>
+      <div><strong>Creativity</strong><span>Learning resources & content</span></div>
+    </section>
+
+    <section class="content-section page-section" id="skills" style="padding-top:58px;padding-bottom:58px">
+      <div class="section-heading" style="margin-bottom:25px"><p class="eyebrow">WHAT I BRING</p><h2>Core Competencies & Tools</h2></div>
+      <div class="experience-grid" style="grid-template-columns:repeat(2,1fr);max-width:900px">
+        <article class="experience-card"><h3>Core Competencies</h3><p>Calendar, inbox and meeting coordination · Document preparation and records management · HR, finance and administrative coordination · Travel research and itinerary preparation · Research and lead generation · Client communication · Project tracking · Event coordination · Content support · English writing, editing and proofreading</p></article>
+        <article class="experience-card"><h3>Tools & Technology</h3><p>Google Workspace (Docs, Sheets, Drive, Gmail, Calendar) · Microsoft Word, Excel and PowerPoint · Outlook · Teams · Slack · Zoom · Canva</p></article>
+      </div>
+    </section>
+
+    <section class="content-section page-section" id="education">
+      <div class="section-heading"><p class="eyebrow">THE FOUNDATION</p><h2>Educational Background</h2><p class="section-intro">A foundation in language, communication, and lifelong learning.</p></div>
+      <div class="timeline" id="educationList"></div>
+    </section>
+
+    <section class="content-section tinted page-section" id="experience">
+      <div class="section-heading"><p class="eyebrow">WHAT I'VE DONE</p><h2>Work Experience</h2><p class="section-intro">A blend of classroom experience, individualized instruction, and behind-the-scenes support.</p></div>
+      <div class="experience-grid" id="experienceList"></div>
+    </section>
+
+    <section class="content-section page-section" id="projects">
+      <div class="section-heading"><p class="eyebrow">SELECTED WORK</p><h2>Projects & Portfolio</h2><p class="section-intro">A selection of educational and administrative work. Add links, screenshots, or downloadable samples as you prepare them.</p></div>
+      <div class="project-grid" id="projectList"></div>
+    </section>
+
+    <section class="contact-section page-section" id="contact">
+      <div class="contact-copy"><p class="eyebrow">LET'S CONNECT</p><h2>Have a project or opportunity in mind?</h2><p>I’d be happy to hear from you. Feel free to reach out for education, tutoring, virtual assistance, or administrative support opportunities.</p></div>
+      <div class="contact-card" id="contactCard"></div>
+    </section>
+  </main>
+
+  <footer><span>© <span id="year"></span> Jechelle Kate Torres</span><span>Thoughtfully made · Hosted with GitHub Pages</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
