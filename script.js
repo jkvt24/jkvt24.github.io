@@ -126,7 +126,7 @@ const portfolio = {
       category: "DEBATE & TUTORING",
       title: "English, Math & Debate Tutoring",
       description: "Online tutoring resources and student-centered activities that develop subject knowledge, communication, and critical thinking.",
-      linkText: "Add a sample or link",
+      linkText: "Add a sample or link" href: "samples.html",
       url: ""
     }
   ],
